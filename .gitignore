@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# App-specific build
+/ManoRobotica/build
+/ManoRobotica/app/build
+
+# Ignore large blend, obj, fbx files directly in the root to save space if not needed?
+# Actually, those 3D files are inside ManoRobotica/. Wait, they are probably needed for the project,
+# but maybe not the .blend files because they are very large. Let's ignore the .blend1 files.
+*.blend1

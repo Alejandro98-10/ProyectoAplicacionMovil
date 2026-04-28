@@ -1,0 +1,13 @@
+# Blender 5.1.1 MTL File: 'Jaguar2.blend'
+# www.blender.org
+
+newmtl model
+Ka 0.050000 0.050000 0.050000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd texture_diffuse.jpg
+map_Ns texture_roughness.jpg
+map_refl texture_metallic.jpg

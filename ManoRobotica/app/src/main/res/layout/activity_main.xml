@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageButton
+        android:id="@+id/btnAbrirDialogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/autores" />
+
+    <!-- Vista 3D del Jaguar (Rajawali) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_weight="6"
+        android:layout_height="0dp">
+        <org.rajawali3d.view.SurfaceView
+            android:id="@+id/gl_surface_view_jaguar"
+            android:layout_width="match_parent"
+            app:renderMode="RENDER_CONTINUOUS"
+            app:frameRate="60.0"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!-- Vista de cámara con overlay de landmarks -->
+    <FrameLayout
+        android:id="@+id/preview_display_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="4">
+
+        <!-- Preview de CameraX -->
+        <androidx.camera.view.PreviewView
+            android:id="@+id/camera_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- Vista 3D de los Brazos Robóticos (Rajawali, Transparente) -->
+        <org.rajawali3d.view.SurfaceView
+            android:id="@+id/gl_surface_view_arms"
+            android:layout_width="match_parent"
+            app:renderMode="RENDER_CONTINUOUS"
+            app:frameRate="60.0"
+            android:layout_height="match_parent" />
+
+        <!-- Overlay para dibujar landmarks de pose -->
+        <upvictoria.pm_sep_dic_2023.iti_271086.pg1u2.eq04.z_u2_iti_271086_e_04.PoseOverlayView
+            android:id="@+id/pose_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+</LinearLayout>
